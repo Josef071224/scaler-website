@@ -79,15 +79,17 @@ export default function CompanyPage() {
       {/* Vision / Quote */}
       <section className="relative text-center py-32 px-6 overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-r from-cyan-500/10 via-purple-500/10 to-emerald-500/10 blur-[200px]" />
-        <motion.blockquote
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.8 }}
-          className="relative text-2xl md:text-3xl font-semibold text-white/90 italic max-w-3xl mx-auto"
-        >
-          "AI will not replace people — but people using AI will replace those who don’t."
-        </motion.blockquote>
+ <motion.blockquote
+  initial={{ opacity: 0 }}
+  whileInView={{ opacity: 1 }}
+  viewport={{ once: true }}
+  transition={{ duration: 0.8 }}
+  className="relative text-2xl md:text-3xl font-semibold text-white/90 italic max-w-3xl mx-auto"
+>
+  &quot;AI will not replace people — but people using AI will replace those who don’t.&quot;
+</motion.blockquote>
+
+
       </section>
 
       {/* Unique CTA */}

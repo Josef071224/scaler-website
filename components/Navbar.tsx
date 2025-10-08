@@ -2,7 +2,7 @@
 'use client'
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
-
+import Image from 'next/image' 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false)
   const [productsOpen, setProductsOpen] = useState(false)
@@ -21,7 +21,7 @@ export default function Navbar() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex h-16 items-center justify-between">
           <Link href="/" className="flex items-center gap-2">
-            <img src="/icon.svg" alt="Scaler" width={24} height={24} />
+            <Image src="/icon.svg" alt="Scaler" width={24} height={24} />
             <span className="font-bold tracking-tight">Scaler</span>
           </Link>
 
